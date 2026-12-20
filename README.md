@@ -2,7 +2,7 @@
 
 [English](./README.en.md)
 
-![Logo de FabLab](./public/icons/logo.svg)
+<img src="./public/icons/logo.svg" alt="Logo de FabLab" width="120">
 
 FabLab es una demo para gestionar los trabajos de impresión de un laboratorio educativo. El equipo del laboratorio puede ver qué archivos corresponden a cada alumno, asignarles una impresora y llevar un registro de los trabajos completados.
 
